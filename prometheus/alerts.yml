@@ -25,3 +25,15 @@ groups:
         for: 6s
         labels: {severity: warning}
         annotations: {summary: "{{ $labels.instance }} is {{ $value }}s behind"}
+      - alert: ReplicaSilentlyBehind
+        # heartbeat says old data while the replica itself reports no lag: a half-open connection
+        expr: lab_heartbeat_lag_seconds > 5 and on(instance) (lab_seconds_behind_source < 2)
+        for: 2s
+        labels: {severity: critical}
+        annotations: {summary: "{{ $labels.instance }}: heartbeat {{ $value }}s old but Seconds_Behind_Source looks fine"}
+      - alert: FailoverWouldLoseData
+        # transactions the source committed that no replica has: lost if the source dies now
+        expr: lab_rpo_exposure_trx > 1000
+        for: 4s
+        labels: {severity: critical}
+        annotations: {summary: "{{ $value }} transactions exist only on {{ $labels.source }}"}

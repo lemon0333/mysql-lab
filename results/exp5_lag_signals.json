@@ -1,0 +1,3956 @@
+[
+ {
+  "scenario": "apply_blocked",
+  "disturb_from_s": 5.0,
+  "disturb_s": 20,
+  "samples": [
+   {
+    "t": 0.0,
+    "read_age_s": 0.018603,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.006006,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.008089,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 1.0,
+    "read_age_s": 0.421989,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.01677,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.395906,
+     "not_received": 0.0,
+     "not_applied": 171.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 2.0,
+    "read_age_s": 0.39839,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.375379,
+     "not_received": 0.0,
+     "not_applied": 225.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.382915,
+     "not_received": 0.0,
+     "not_applied": 88.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 3.0,
+    "read_age_s": 0.039325,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.007248,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.371259,
+     "not_received": 0.0,
+     "not_applied": 246.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 4.0,
+    "read_age_s": 0.420612,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.388814,
+     "not_received": 0.0,
+     "not_applied": 210.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.399286,
+     "not_received": 0.0,
+     "not_applied": 402.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 5.0,
+    "read_age_s": 0.407216,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.376937,
+     "not_received": 0.0,
+     "not_applied": 140.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.384844,
+     "not_received": 0.0,
+     "not_applied": 403.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 6.0,
+    "read_age_s": 0.02535,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.363312,
+     "not_received": 0.0,
+     "not_applied": 4.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 1.368986,
+     "not_received": 0.0,
+     "not_applied": 1960.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 7.0,
+    "read_age_s": 0.026204,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.368894,
+     "not_received": 0.0,
+     "not_applied": 8.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 2.370916,
+     "not_received": 0.0,
+     "not_applied": 3857.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 8.0,
+    "read_age_s": 3.394352,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.373374,
+     "not_received": 0.0,
+     "not_applied": 315.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 3.377701,
+     "not_received": 0.0,
+     "not_applied": 6331.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 9.0,
+    "read_age_s": 4.382207,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.364812,
+     "not_received": 0.0,
+     "not_applied": 358.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 4.0,
+     "hb": 4.368491,
+     "not_received": 0.0,
+     "not_applied": 8780.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 10.0,
+    "read_age_s": 0.386562,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.369473,
+     "not_received": 0.0,
+     "not_applied": 717.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 5.0,
+     "hb": 5.369702,
+     "not_received": 0.0,
+     "not_applied": 10980.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 11.0,
+    "read_age_s": 6.376824,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.863957,
+     "not_received": 0.0,
+     "not_applied": 1299.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 6.0,
+     "hb": 6.367483,
+     "not_received": 0.0,
+     "not_applied": 13316.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 12.0,
+    "read_age_s": 0.896274,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.874009,
+     "not_received": 0.0,
+     "not_applied": 2021.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 7.0,
+     "hb": 7.378154,
+     "not_received": 0.0,
+     "not_applied": 15787.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 13.0,
+    "read_age_s": 0.87886,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.865301,
+     "not_received": 0.0,
+     "not_applied": 1702.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 8.0,
+     "hb": 8.366941,
+     "not_received": 0.0,
+     "not_applied": 17997.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 14.0,
+    "read_age_s": 0.888783,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.872293,
+     "not_received": 0.0,
+     "not_applied": 1377.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 9.0,
+     "hb": 9.373735,
+     "not_received": 0.0,
+     "not_applied": 19975.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 15.0,
+    "read_age_s": 0.896701,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.010563,
+     "not_received": 0.0,
+     "not_applied": 2342.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 10.0,
+     "hb": 10.378821,
+     "not_received": 0.0,
+     "not_applied": 22594.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 16.0,
+    "read_age_s": 1.401759,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.372897,
+     "not_received": 0.0,
+     "not_applied": 2230.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 11.0,
+     "hb": 11.381849,
+     "not_received": 0.0,
+     "not_applied": 24419.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 17.0,
+    "read_age_s": 1.388447,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.370934,
+     "not_received": 0.0,
+     "not_applied": 2113.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 12.0,
+     "hb": 12.373186,
+     "not_received": 0.0,
+     "not_applied": 26474.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 18.0,
+    "read_age_s": 1.035184,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.011227,
+     "not_received": 0.0,
+     "not_applied": 1745.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 13.0,
+     "hb": 13.376787,
+     "not_received": 0.0,
+     "not_applied": 28272.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 19.0,
+    "read_age_s": 0.880525,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.867088,
+     "not_received": 0.0,
+     "not_applied": 1696.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 14.0,
+     "hb": 14.372132,
+     "not_received": 0.0,
+     "not_applied": 30288.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 20.0,
+    "read_age_s": 1.400881,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.382455,
+     "not_received": 0.0,
+     "not_applied": 3120.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 15.0,
+     "hb": 15.388213,
+     "not_received": 0.0,
+     "not_applied": 33189.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 21.0,
+    "read_age_s": 1.89227,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.869446,
+     "not_received": 0.0,
+     "not_applied": 3356.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 16.0,
+     "hb": 16.375504,
+     "not_received": 0.0,
+     "not_applied": 35268.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 22.0,
+    "read_age_s": 1.875933,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.860745,
+     "not_received": 0.0,
+     "not_applied": 3334.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 17.0,
+     "hb": 17.369354,
+     "not_received": 0.0,
+     "not_applied": 37358.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 23.0,
+    "read_age_s": 1.899833,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.876523,
+     "not_received": 0.0,
+     "not_applied": 3131.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 18.0,
+     "hb": 18.384248,
+     "not_received": 0.0,
+     "not_applied": 38933.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 24.0,
+    "read_age_s": 1.887959,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.869498,
+     "not_received": 0.0,
+     "not_applied": 3313.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 19.0,
+     "hb": 19.373986,
+     "not_received": 0.0,
+     "not_applied": 40888.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 25.0,
+    "read_age_s": 1.886592,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.867011,
+     "not_received": 0.0,
+     "not_applied": 3014.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 20.0,
+     "hb": 20.374677,
+     "not_received": 0.0,
+     "not_applied": 42653.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 26.0,
+    "read_age_s": 1.907356,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.874029,
+     "not_received": 0.0,
+     "not_applied": 2511.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 20.0,
+     "hb": 20.388021,
+     "not_received": 0.0,
+     "not_applied": 42726.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 27.0,
+    "read_age_s": 1.89016,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.871652,
+     "not_received": 0.0,
+     "not_applied": 1998.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 20.0,
+     "hb": 20.38444,
+     "not_received": 0.0,
+     "not_applied": 42509.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 28.0,
+    "read_age_s": 0.892072,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.871099,
+     "not_received": 0.0,
+     "not_applied": 1334.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 21.0,
+     "hb": 20.880868,
+     "not_received": 0.0,
+     "not_applied": 42290.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 29.0,
+    "read_age_s": 0.885429,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.867771,
+     "not_received": 0.0,
+     "not_applied": 738.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 21.0,
+     "hb": 20.877661,
+     "not_received": 0.0,
+     "not_applied": 41910.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 30.0,
+    "read_age_s": 0.894535,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.873318,
+     "not_received": 0.0,
+     "not_applied": 912.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 21.0,
+     "hb": 21.382923,
+     "not_received": 0.0,
+     "not_applied": 42205.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 31.0,
+    "read_age_s": 0.871788,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.85907,
+     "not_received": 0.0,
+     "not_applied": 760.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 22.0,
+     "hb": 21.869076,
+     "not_received": 0.0,
+     "not_applied": 42161.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 32.0,
+    "read_age_s": 0.392333,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.368477,
+     "not_received": 0.0,
+     "not_applied": 351.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 22.0,
+     "hb": 22.020166,
+     "not_received": 0.0,
+     "not_applied": 42243.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 33.0,
+    "read_age_s": 0.024007,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.010033,
+     "not_received": 0.0,
+     "not_applied": 10.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 22.0,
+     "hb": 22.376598,
+     "not_received": 0.0,
+     "not_applied": 41771.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 34.0,
+    "read_age_s": 0.034958,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.367738,
+     "not_received": 0.0,
+     "not_applied": 24.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 22.0,
+     "hb": 22.378705,
+     "not_received": 0.0,
+     "not_applied": 41669.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 35.0,
+    "read_age_s": 0.021002,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.362026,
+     "not_received": 0.0,
+     "not_applied": 11.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 22.0,
+     "hb": 22.374494,
+     "not_received": 0.0,
+     "not_applied": 41706.0,
+     "io": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "scenario": "link_4mbit",
+  "disturb_from_s": 5.0,
+  "disturb_s": 20,
+  "rpo_exposure_at_kill": 36270.0,
+  "kill_at_s": 27.4,
+  "lost_trx_actual": 41729,
+  "detect_s": 4.41,
+  "new_source": "mysql3",
+  "lost_acked_writes": 41684,
+  "samples": [
+   {
+    "t": 0.0,
+    "read_age_s": 0.020868,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.005561,
+     "not_received": 0.0,
+     "not_applied": 1.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.008359,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 1.0,
+    "read_age_s": 0.029046,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.275997,
+     "not_received": 0.0,
+     "not_applied": 24.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.281148,
+     "not_received": 0.0,
+     "not_applied": 31.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 2.0,
+    "read_age_s": 0.290449,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.272149,
+     "not_received": 0.0,
+     "not_applied": 46.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.276279,
+     "not_received": 0.0,
+     "not_applied": 265.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 3.0,
+    "read_age_s": 0.286266,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.269356,
+     "not_received": 0.0,
+     "not_applied": 60.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.276748,
+     "not_received": 0.0,
+     "not_applied": 252.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 4.0,
+    "read_age_s": 0.291711,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.274159,
+     "not_received": 0.0,
+     "not_applied": 281.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.277894,
+     "not_received": 0.0,
+     "not_applied": 294.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 5.0,
+    "read_age_s": 0.295618,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.274336,
+     "not_received": 0.0,
+     "not_applied": 355.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.279372,
+     "not_received": 0.0,
+     "not_applied": 501.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 6.0,
+    "read_age_s": 0.287534,
+    "rpo_exposure": 257.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.270052,
+     "not_received": 274.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.274753,
+     "not_received": 257.0,
+     "not_applied": 215.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 7.0,
+    "read_age_s": 1.022689,
+    "rpo_exposure": 2410.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.006331,
+     "not_received": 2505.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 1.010091,
+     "not_received": 2410.0,
+     "not_applied": 43.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 8.0,
+    "read_age_s": 1.780179,
+    "rpo_exposure": 4562.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.766669,
+     "not_received": 4611.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 1.769043,
+     "not_received": 4562.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 9.0,
+    "read_age_s": 2.77508,
+    "rpo_exposure": 7403.0,
+    "mysql2": {
+     "sbs": 3.0,
+     "hb": 2.764787,
+     "not_received": 7514.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 2.766729,
+     "not_received": 7403.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 10.0,
+    "read_age_s": 3.7824,
+    "rpo_exposure": 10000.0,
+    "mysql2": {
+     "sbs": 3.0,
+     "hb": 3.769154,
+     "not_received": 10114.0,
+     "not_applied": 8.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 3.771328,
+     "not_received": 10000.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 11.0,
+    "read_age_s": 4.284322,
+    "rpo_exposure": 12558.0,
+    "mysql2": {
+     "sbs": 4.0,
+     "hb": 4.27074,
+     "not_received": 12682.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 4.0,
+     "hb": 4.273494,
+     "not_received": 12558.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 12.0,
+    "read_age_s": 5.021354,
+    "rpo_exposure": 14509.0,
+    "mysql2": {
+     "sbs": 5.0,
+     "hb": 5.00758,
+     "not_received": 14565.0,
+     "not_applied": 25.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 5.0,
+     "hb": 5.011588,
+     "not_received": 14509.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 13.0,
+    "read_age_s": 5.789237,
+    "rpo_exposure": 16763.0,
+    "mysql2": {
+     "sbs": 6.0,
+     "hb": 5.771802,
+     "not_received": 16783.0,
+     "not_applied": 20.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 6.0,
+     "hb": 5.775683,
+     "not_received": 16763.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 14.0,
+    "read_age_s": null,
+    "rpo_exposure": 18957.0,
+    "mysql2": {
+     "sbs": 7.0,
+     "hb": 6.766563,
+     "not_received": 18957.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 7.0,
+     "hb": 6.770703,
+     "not_received": 19024.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 16.0,
+    "read_age_s": null,
+    "rpo_exposure": 22564.0,
+    "mysql2": {
+     "sbs": 8.0,
+     "hb": 8.296834,
+     "not_received": 22675.0,
+     "not_applied": 43.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 8.0,
+     "hb": 8.299705,
+     "not_received": 22564.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 18.1,
+    "read_age_s": null,
+    "rpo_exposure": 26083.0,
+    "mysql2": {
+     "sbs": 10.0,
+     "hb": 10.071218,
+     "not_received": 26500.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 10.0,
+     "hb": 9.843634,
+     "not_received": 26083.0,
+     "not_applied": 72.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 20.1,
+    "read_age_s": null,
+    "rpo_exposure": 29186.0,
+    "mysql2": {
+     "sbs": 12.0,
+     "hb": 11.873202,
+     "not_received": 29982.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 11.0,
+     "hb": 11.877154,
+     "not_received": 29186.0,
+     "not_applied": 26.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 22.1,
+    "read_age_s": null,
+    "rpo_exposure": 32749.0,
+    "mysql2": {
+     "sbs": 13.0,
+     "hb": 13.912722,
+     "not_received": 33981.0,
+     "not_applied": 35.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 13.0,
+     "hb": 13.156019,
+     "not_received": 32749.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 24.2,
+    "read_age_s": null,
+    "rpo_exposure": 36270.0,
+    "mysql2": {
+     "sbs": 15.0,
+     "hb": 15.186283,
+     "not_received": 37443.0,
+     "not_applied": 134.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 15.0,
+     "hb": 14.953997,
+     "not_received": 36270.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 26.2,
+    "read_age_s": 18.187033,
+    "rpo_exposure": 39299.0,
+    "mysql2": {
+     "sbs": 17.0,
+     "hb": 16.993943,
+     "not_received": 40559.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 16.0,
+     "hb": 16.497894,
+     "not_received": 39299.0,
+     "not_applied": 4.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 28.2,
+    "read_age_s": 18.197725,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 29.2,
+    "read_age_s": 19.218177,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 19.972932,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 19.212041,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 30.2,
+    "read_age_s": 20.213124,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 20.962849,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 20.203046,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 31.2,
+    "read_age_s": 0.43187,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 21.960063,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 21.198988,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 33.2,
+    "read_age_s": 0.487229,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.45847,
+     "not_received": 0.0,
+     "not_applied": 798.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 34.2,
+    "read_age_s": 0.479665,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.457632,
+     "not_received": 0.0,
+     "not_applied": 838.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 35.2,
+    "read_age_s": 0.462659,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.4505,
+     "not_received": 0.0,
+     "not_applied": 565.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 36.2,
+    "read_age_s": 0.952141,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.941949,
+     "not_received": 0.0,
+     "not_applied": 941.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 37.2,
+    "read_age_s": 0.452726,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.436261,
+     "not_received": 0.0,
+     "not_applied": 1202.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 38.2,
+    "read_age_s": 0.973675,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.95761,
+     "not_received": 0.0,
+     "not_applied": 1702.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 39.2,
+    "read_age_s": 0.969595,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.956452,
+     "not_received": 0.0,
+     "not_applied": 2158.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 40.2,
+    "read_age_s": 1.021876,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.454201,
+     "not_received": 0.0,
+     "not_applied": 2624.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 41.2,
+    "read_age_s": 1.479746,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.459185,
+     "not_received": 0.0,
+     "not_applied": 2967.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 42.2,
+    "read_age_s": 1.973204,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.95747,
+     "not_received": 0.0,
+     "not_applied": 3385.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 43.2,
+    "read_age_s": 1.966423,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.952888,
+     "not_received": 0.0,
+     "not_applied": 3021.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 44.2,
+    "read_age_s": 1.478263,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.455269,
+     "not_received": 0.0,
+     "not_applied": 2997.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 45.2,
+    "read_age_s": 1.973685,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.95455,
+     "not_received": 0.0,
+     "not_applied": 3652.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 46.2,
+    "read_age_s": 1.9866,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.961017,
+     "not_received": 0.0,
+     "not_applied": 3989.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 47.2,
+    "read_age_s": 19.987187,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.953631,
+     "not_received": 0.0,
+     "not_applied": 4225.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   }
+  ]
+ },
+ {
+  "scenario": "blackhole_60s",
+  "disturb_from_s": 5.0,
+  "disturb_s": 20,
+  "rpo_exposure_at_kill": 67800.0,
+  "kill_at_s": 27.4,
+  "lost_trx_actual": 69147,
+  "detect_s": 9.28,
+  "new_source": "mysql3",
+  "lost_acked_writes": 69082,
+  "samples": [
+   {
+    "t": 0.0,
+    "read_age_s": 0.014091,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.004342,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.005838,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 1.0,
+    "read_age_s": 0.351396,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.333929,
+     "not_received": 0.0,
+     "not_applied": 159.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.337018,
+     "not_received": 0.0,
+     "not_applied": 48.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 2.0,
+    "read_age_s": 0.02438,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.331374,
+     "not_received": 0.0,
+     "not_applied": 334.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.012661,
+     "not_received": 0.0,
+     "not_applied": 15.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 3.0,
+    "read_age_s": 0.364144,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.330128,
+     "not_received": 0.0,
+     "not_applied": 291.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.341542,
+     "not_received": 0.0,
+     "not_applied": 117.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 4.0,
+    "read_age_s": 0.349781,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.330123,
+     "not_received": 0.0,
+     "not_applied": 406.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.334663,
+     "not_received": 0.0,
+     "not_applied": 735.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 5.0,
+    "read_age_s": 0.361947,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.328791,
+     "not_received": 0.0,
+     "not_applied": 97.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.831516,
+     "not_received": 0.0,
+     "not_applied": 1273.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 6.0,
+    "read_age_s": 0.352632,
+    "rpo_exposure": 377.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.327311,
+     "not_received": 385.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.82219,
+     "not_received": 377.0,
+     "not_applied": 915.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 7.0,
+    "read_age_s": 1.335409,
+    "rpo_exposure": 3626.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 1.322626,
+     "not_received": 3634.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 1.326457,
+     "not_received": 3626.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 8.0,
+    "read_age_s": 2.336913,
+    "rpo_exposure": 6223.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 2.322115,
+     "not_received": 6231.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 2.325206,
+     "not_received": 6223.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 9.0,
+    "read_age_s": 3.335415,
+    "rpo_exposure": 9577.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 3.322135,
+     "not_received": 9585.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 3.324831,
+     "not_received": 9577.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 10.0,
+    "read_age_s": 4.341558,
+    "rpo_exposure": 12614.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 4.32476,
+     "not_received": 12622.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 4.32862,
+     "not_received": 12614.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 11.0,
+    "read_age_s": 5.33479,
+    "rpo_exposure": 16354.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 5.322209,
+     "not_received": 16362.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 5.32549,
+     "not_received": 16354.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 12.0,
+    "read_age_s": 6.334518,
+    "rpo_exposure": 19796.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 6.3231,
+     "not_received": 19804.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 6.325604,
+     "not_received": 19796.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 13.0,
+    "read_age_s": 7.341206,
+    "rpo_exposure": 23086.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 7.324384,
+     "not_received": 23094.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 7.328135,
+     "not_received": 23086.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 14.0,
+    "read_age_s": 8.340929,
+    "rpo_exposure": 26292.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 8.324224,
+     "not_received": 26300.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 8.327777,
+     "not_received": 26292.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 15.0,
+    "read_age_s": 9.33785,
+    "rpo_exposure": 29489.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 9.325031,
+     "not_received": 29497.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 9.327985,
+     "not_received": 29489.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 16.0,
+    "read_age_s": 10.33916,
+    "rpo_exposure": 32616.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 10.323208,
+     "not_received": 32624.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 10.327014,
+     "not_received": 32616.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 17.0,
+    "read_age_s": 11.33406,
+    "rpo_exposure": 36004.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 11.322585,
+     "not_received": 36012.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 11.325013,
+     "not_received": 36004.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 18.0,
+    "read_age_s": 12.338271,
+    "rpo_exposure": 39472.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 12.324331,
+     "not_received": 39480.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 12.328048,
+     "not_received": 39472.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 19.0,
+    "read_age_s": 13.340542,
+    "rpo_exposure": 42799.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 13.323445,
+     "not_received": 42807.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 13.328358,
+     "not_received": 42799.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 20.0,
+    "read_age_s": 14.340754,
+    "rpo_exposure": 45980.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 14.324715,
+     "not_received": 45988.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 14.328847,
+     "not_received": 45980.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 21.0,
+    "read_age_s": 15.341513,
+    "rpo_exposure": 49142.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 15.325826,
+     "not_received": 49150.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 15.328869,
+     "not_received": 49142.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 22.0,
+    "read_age_s": 16.343141,
+    "rpo_exposure": 52243.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 16.325945,
+     "not_received": 52251.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 16.329417,
+     "not_received": 52243.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 23.0,
+    "read_age_s": 17.340681,
+    "rpo_exposure": 55576.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 17.323932,
+     "not_received": 55584.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 17.327621,
+     "not_received": 55576.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 24.0,
+    "read_age_s": 18.340892,
+    "rpo_exposure": 58573.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 18.324863,
+     "not_received": 58581.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 18.32848,
+     "not_received": 58573.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 25.0,
+    "read_age_s": 19.340398,
+    "rpo_exposure": 61698.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 19.32585,
+     "not_received": 61706.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 19.328937,
+     "not_received": 61698.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 26.0,
+    "read_age_s": 20.353567,
+    "rpo_exposure": 64756.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 20.327958,
+     "not_received": 64764.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 20.332074,
+     "not_received": 64756.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 27.0,
+    "read_age_s": 21.341763,
+    "rpo_exposure": 67800.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 21.326172,
+     "not_received": 67808.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 21.330627,
+     "not_received": 67800.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 28.0,
+    "read_age_s": 22.329449,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 29.0,
+    "read_age_s": 23.357292,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 23.344882,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 23.347336,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 30.0,
+    "read_age_s": 24.332977,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 24.324662,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 24.326217,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 31.0,
+    "read_age_s": 25.337217,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 25.327651,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 25.329413,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 32.0,
+    "read_age_s": 27.291944,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 26.324415,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 26.325778,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 33.0,
+    "read_age_s": 27.334139,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 27.325136,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 27.326737,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 34.0,
+    "read_age_s": 28.336549,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 28.326023,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 28.327291,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 35.0,
+    "read_age_s": 29.341397,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 29.328597,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 29.331659,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 36.0,
+    "read_age_s": 30.340276,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 30.328984,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 30.330722,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 37.0,
+    "read_age_s": 0.01618,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 32.0,
+     "hb": 0.003675,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 38.0,
+    "read_age_s": 0.466456,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.32122,
+     "not_received": 0.0,
+     "not_applied": 236.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 39.0,
+    "read_age_s": 0.328585,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.313554,
+     "not_received": 0.0,
+     "not_applied": 355.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 40.0,
+    "read_age_s": 0.333701,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.321337,
+     "not_received": 0.0,
+     "not_applied": 503.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 41.0,
+    "read_age_s": 0.819702,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.799896,
+     "not_received": 0.0,
+     "not_applied": 810.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 42.0,
+    "read_age_s": 0.836676,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.819878,
+     "not_received": 0.0,
+     "not_applied": 1263.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 43.0,
+    "read_age_s": 0.835058,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.819847,
+     "not_received": 0.0,
+     "not_applied": 1335.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 44.0,
+    "read_age_s": 0.833774,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.819918,
+     "not_received": 0.0,
+     "not_applied": 1473.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 45.0,
+    "read_age_s": 1.028913,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.009637,
+     "not_received": 0.0,
+     "not_applied": 1918.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 46.0,
+    "read_age_s": 1.022583,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.320398,
+     "not_received": 0.0,
+     "not_applied": 2371.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 47.0,
+    "read_age_s": 1.344105,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.322708,
+     "not_received": 0.0,
+     "not_applied": 2703.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 48.0,
+    "read_age_s": 1.331822,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.316212,
+     "not_received": 0.0,
+     "not_applied": 2926.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 49.0,
+    "read_age_s": 1.84418,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.822065,
+     "not_received": 0.0,
+     "not_applied": 3261.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 50.0,
+    "read_age_s": 1.831744,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.818132,
+     "not_received": 0.0,
+     "not_applied": 3623.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 51.0,
+    "read_age_s": 23.846307,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.818902,
+     "not_received": 0.0,
+     "not_applied": 3995.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 52.0,
+    "read_age_s": 2.029781,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 3.0,
+     "hb": 2.320402,
+     "not_received": 0.0,
+     "not_applied": 4706.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   }
+  ]
+ },
+ {
+  "scenario": "blackhole_4s",
+  "disturb_from_s": 5.0,
+  "disturb_s": 20,
+  "rpo_exposure_at_kill": 57494.0,
+  "kill_at_s": 27.5,
+  "lost_trx_actual": 64697,
+  "detect_s": 1.22,
+  "new_source": "mysql3",
+  "lost_acked_writes": 64639,
+  "samples": [
+   {
+    "t": 0.0,
+    "read_age_s": 0.017508,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.005265,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.00833,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 1.0,
+    "read_age_s": 0.032961,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.138409,
+     "not_received": 0.0,
+     "not_applied": 17.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.143658,
+     "not_received": 0.0,
+     "not_applied": 24.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 2.0,
+    "read_age_s": 0.175353,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.147642,
+     "not_received": 0.0,
+     "not_applied": 64.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.154905,
+     "not_received": 0.0,
+     "not_applied": 73.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 3.0,
+    "read_age_s": 0.167545,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.012295,
+     "not_received": 0.0,
+     "not_applied": 8.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.152303,
+     "not_received": 0.0,
+     "not_applied": 104.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 4.0,
+    "read_age_s": 0.166655,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.015531,
+     "not_received": 0.0,
+     "not_applied": 7.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.151781,
+     "not_received": 0.0,
+     "not_applied": 84.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 5.0,
+    "read_age_s": 0.077309,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.152202,
+     "not_received": 0.0,
+     "not_applied": 18.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.15879,
+     "not_received": 0.0,
+     "not_applied": 79.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 6.0,
+    "read_age_s": 0.153332,
+    "rpo_exposure": 119.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.140273,
+     "not_received": 120.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.142753,
+     "not_received": 119.0,
+     "not_applied": 79.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 7.0,
+    "read_age_s": 1.152765,
+    "rpo_exposure": 3323.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 1.137162,
+     "not_received": 3324.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 1.139451,
+     "not_received": 3323.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 8.0,
+    "read_age_s": 2.152582,
+    "rpo_exposure": 6620.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 2.137739,
+     "not_received": 6621.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 2.140879,
+     "not_received": 6620.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 9.0,
+    "read_age_s": 3.152016,
+    "rpo_exposure": 10058.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 3.138357,
+     "not_received": 10059.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 3.141004,
+     "not_received": 10058.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 10.0,
+    "read_age_s": 4.149758,
+    "rpo_exposure": 13593.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 4.137138,
+     "not_received": 13594.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 4.14052,
+     "not_received": 13593.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 11.0,
+    "read_age_s": null,
+    "rpo_exposure": 17399.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 5.137969,
+     "not_received": 17400.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 5.141068,
+     "not_received": 17399.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 13.0,
+    "read_age_s": null,
+    "rpo_exposure": 24362.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 7.161949,
+     "not_received": 24363.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 7.166242,
+     "not_received": 24362.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 15.1,
+    "read_age_s": null,
+    "rpo_exposure": 30442.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 9.190579,
+     "not_received": 30443.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 9.193619,
+     "not_received": 30442.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 17.1,
+    "read_age_s": null,
+    "rpo_exposure": 36262.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 11.22088,
+     "not_received": 36263.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 11.224048,
+     "not_received": 36262.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 19.1,
+    "read_age_s": null,
+    "rpo_exposure": 41861.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 13.24837,
+     "not_received": 41862.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 13.25163,
+     "not_received": 41861.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 21.1,
+    "read_age_s": null,
+    "rpo_exposure": 47268.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 15.275917,
+     "not_received": 47269.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 15.278764,
+     "not_received": 47268.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 23.2,
+    "read_age_s": null,
+    "rpo_exposure": 52105.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 17.305694,
+     "not_received": 52106.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 17.311013,
+     "not_received": 52105.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 25.2,
+    "read_age_s": null,
+    "rpo_exposure": 57494.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 19.338718,
+     "not_received": 57495.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 19.341842,
+     "not_received": 57494.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 27.2,
+    "read_age_s": null,
+    "rpo_exposure": 63668.0,
+    "mysql2": {
+     "sbs": NaN,
+     "hb": 21.36757,
+     "not_received": 63669.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    },
+    "mysql3": {
+     "sbs": NaN,
+     "hb": 21.372103,
+     "not_received": 63668.0,
+     "not_applied": 0.0,
+     "io": 0.0
+    }
+   },
+   {
+    "t": 29.3,
+    "read_age_s": null,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 31.3,
+    "read_age_s": 0.384246,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.005652,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 32.3,
+    "read_age_s": 0.418159,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.402026,
+     "not_received": 0.0,
+     "not_applied": 136.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 33.3,
+    "read_age_s": 0.425883,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.407316,
+     "not_received": 0.0,
+     "not_applied": 86.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 34.3,
+    "read_age_s": 0.035649,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.403546,
+     "not_received": 0.0,
+     "not_applied": 53.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 35.3,
+    "read_age_s": 0.426324,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.409654,
+     "not_received": 0.0,
+     "not_applied": 171.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 36.3,
+    "read_age_s": 0.435946,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.415151,
+     "not_received": 0.0,
+     "not_applied": 384.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 37.3,
+    "read_age_s": 0.425322,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.40943,
+     "not_received": 0.0,
+     "not_applied": 453.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 38.3,
+    "read_age_s": 0.425385,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.406175,
+     "not_received": 0.0,
+     "not_applied": 636.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 39.3,
+    "read_age_s": 0.92122,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.906591,
+     "not_received": 0.0,
+     "not_applied": 1356.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 40.3,
+    "read_age_s": 0.92188,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 0.908645,
+     "not_received": 0.0,
+     "not_applied": 1664.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 41.3,
+    "read_age_s": 1.020488,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.004003,
+     "not_received": 0.0,
+     "not_applied": 2224.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 42.3,
+    "read_age_s": 1.423952,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.407276,
+     "not_received": 0.0,
+     "not_applied": 2662.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 43.3,
+    "read_age_s": 1.430762,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.412702,
+     "not_received": 0.0,
+     "not_applied": 3038.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 44.3,
+    "read_age_s": 1.919906,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 1.0,
+     "hb": 1.907009,
+     "not_received": 0.0,
+     "not_applied": 3354.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 45.3,
+    "read_age_s": 17.928852,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 2.0,
+     "hb": 1.906609,
+     "not_received": 0.0,
+     "not_applied": 3667.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   }
+  ]
+ },
+ {
+  "scenario": "blackhole_60s_hb",
+  "disturb_from_s": 5.0,
+  "disturb_s": 20,
+  "rpo_exposure_at_kill": 55446.0,
+  "kill_at_s": 27.3,
+  "lost_trx_actual": 64629,
+  "detect_s": 9.35,
+  "new_source": "mysql2",
+  "lost_acked_writes": 64572,
+  "samples": [
+   {
+    "t": 0.0,
+    "read_age_s": 0.017129,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.004595,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.007167,
+     "not_received": 0.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 1.0,
+    "read_age_s": 0.488341,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.457569,
+     "not_received": 10.0,
+     "not_applied": 35.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.465099,
+     "not_received": 0.0,
+     "not_applied": 81.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 2.0,
+    "read_age_s": 0.031248,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.010596,
+     "not_received": 0.0,
+     "not_applied": 10.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.014114,
+     "not_received": 0.0,
+     "not_applied": 8.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 3.0,
+    "read_age_s": 0.041789,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.465276,
+     "not_received": 0.0,
+     "not_applied": 92.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.020796,
+     "not_received": 0.0,
+     "not_applied": 3.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 4.0,
+    "read_age_s": 0.47654,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.45763,
+     "not_received": 0.0,
+     "not_applied": 86.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.46168,
+     "not_received": 0.0,
+     "not_applied": 60.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 5.0,
+    "read_age_s": 0.497827,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.465464,
+     "not_received": 0.0,
+     "not_applied": 53.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.472378,
+     "not_received": 0.0,
+     "not_applied": 390.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 6.0,
+    "read_age_s": 0.476778,
+    "rpo_exposure": 717.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 0.45685,
+     "not_received": 717.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.461857,
+     "not_received": 717.0,
+     "not_applied": 108.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 7.0,
+    "read_age_s": 1.474338,
+    "rpo_exposure": 3642.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 1.458056,
+     "not_received": 3642.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 1.46305,
+     "not_received": 3642.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 8.0,
+    "read_age_s": 2.468795,
+    "rpo_exposure": 6592.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 2.453981,
+     "not_received": 6592.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 2.458,
+     "not_received": 6592.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 9.0,
+    "read_age_s": 3.473101,
+    "rpo_exposure": 9705.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 3.457388,
+     "not_received": 9705.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 3.461475,
+     "not_received": 9705.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 10.0,
+    "read_age_s": 4.467538,
+    "rpo_exposure": 12909.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 4.454171,
+     "not_received": 12909.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 4.456452,
+     "not_received": 12909.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 11.0,
+    "read_age_s": 5.471043,
+    "rpo_exposure": 16487.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 5.456717,
+     "not_received": 16487.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 5.459521,
+     "not_received": 16487.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 12.0,
+    "read_age_s": null,
+    "rpo_exposure": 19849.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 6.454634,
+     "not_received": 19849.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 6.45801,
+     "not_received": 19849.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 14.0,
+    "read_age_s": null,
+    "rpo_exposure": 26128.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 8.479517,
+     "not_received": 26128.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 8.4827,
+     "not_received": 26128.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 16.1,
+    "read_age_s": null,
+    "rpo_exposure": 32302.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 10.504163,
+     "not_received": 32302.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 10.507476,
+     "not_received": 32302.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 18.1,
+    "read_age_s": null,
+    "rpo_exposure": 38235.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 12.535141,
+     "not_received": 38235.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 12.537293,
+     "not_received": 38235.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 20.1,
+    "read_age_s": null,
+    "rpo_exposure": 44166.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 14.561033,
+     "not_received": 44166.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 14.564851,
+     "not_received": 44166.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 22.1,
+    "read_age_s": null,
+    "rpo_exposure": 49886.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 16.591092,
+     "not_received": 49886.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 16.592583,
+     "not_received": 49886.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 24.2,
+    "read_age_s": null,
+    "rpo_exposure": 55446.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 18.612493,
+     "not_received": 55446.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 18.614957,
+     "not_received": 55446.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 26.2,
+    "read_age_s": null,
+    "rpo_exposure": 61294.0,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 20.635941,
+     "not_received": 61294.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 20.63842,
+     "not_received": 61294.0,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 28.2,
+    "read_age_s": null,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    }
+   },
+   {
+    "t": 30.2,
+    "read_age_s": null,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 24.688185,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 24.689509,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 32.3,
+    "read_age_s": null,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 26.708868,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 26.710934,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 34.3,
+    "read_age_s": null,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 28.727888,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 28.729375,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 36.3,
+    "read_age_s": 0.054591,
+    "rpo_exposure": null,
+    "mysql2": {
+     "sbs": 0.0,
+     "hb": 30.751633,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 30.753523,
+     "not_received": null,
+     "not_applied": 0.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 37.3,
+    "read_age_s": 0.250654,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.238539,
+     "not_received": 0.0,
+     "not_applied": 30.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 38.3,
+    "read_age_s": 0.725927,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 0.0,
+     "hb": 0.711742,
+     "not_received": 0.0,
+     "not_applied": 594.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 39.3,
+    "read_age_s": 0.530489,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.515044,
+     "not_received": 0.0,
+     "not_applied": 846.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 40.3,
+    "read_age_s": 0.765859,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.750275,
+     "not_received": 0.0,
+     "not_applied": 1038.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 41.3,
+    "read_age_s": 0.753367,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.740885,
+     "not_received": 0.0,
+     "not_applied": 1343.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 42.3,
+    "read_age_s": 1.003748,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 1.0,
+     "hb": 0.992067,
+     "not_received": 0.0,
+     "not_applied": 1934.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 43.3,
+    "read_age_s": 1.028543,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 1.008565,
+     "not_received": 0.0,
+     "not_applied": 2340.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 44.3,
+    "read_age_s": 1.260821,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 1.245119,
+     "not_received": 0.0,
+     "not_applied": 2729.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 45.3,
+    "read_age_s": 1.759173,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 1.743392,
+     "not_received": 0.0,
+     "not_applied": 3257.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 46.3,
+    "read_age_s": 1.75128,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 1.739085,
+     "not_received": 0.0,
+     "not_applied": 3773.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 47.3,
+    "read_age_s": 2.028022,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 2.0,
+     "hb": 2.013496,
+     "not_received": 0.0,
+     "not_applied": 4338.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 48.3,
+    "read_age_s": 2.025797,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 2.012494,
+     "not_received": 0.0,
+     "not_applied": 4965.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 49.3,
+    "read_age_s": 2.754701,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 2.741421,
+     "not_received": 0.0,
+     "not_applied": 5557.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 50.3,
+    "read_age_s": 2.760808,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 2.745569,
+     "not_received": 0.0,
+     "not_applied": 6115.0,
+     "io": 1.0
+    }
+   },
+   {
+    "t": 51.3,
+    "read_age_s": 3.016756,
+    "rpo_exposure": 0.0,
+    "mysql2": {
+     "sbs": null,
+     "hb": null,
+     "not_received": null,
+     "not_applied": null,
+     "io": null
+    },
+    "mysql3": {
+     "sbs": 3.0,
+     "hb": 3.005177,
+     "not_received": 0.0,
+     "not_applied": 6427.0,
+     "io": 1.0
+    }
+   }
+  ]
+ }
+]

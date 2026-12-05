@@ -58,8 +58,18 @@ services:
     <<: *exporter
     command: [--mysqld.address=mysql3:3306, --mysqld.username=exporter]
 
+  ha-exporter:
+    # cross-node replication safety metrics (tools/ha_exporter.py)
+    build: ./tools
+    image: mysql-lab-tools:latest
+    command: [python, ha_exporter.py]
+    volumes:
+      - ./tools:/tools:ro
+    restart: unless-stopped
+
   prometheus:
     image: prom/prometheus:latest
+    extra_hosts: ["host.docker.internal:host-gateway"]  # scrape writer.py / failover.py on the host
     command: [--config.file=/etc/prometheus/prometheus.yml, --storage.tsdb.retention.time=2d, --web.enable-lifecycle]
     ports: ["9090:9090"]
     volumes:

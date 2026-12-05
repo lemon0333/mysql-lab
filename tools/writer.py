@@ -1,6 +1,9 @@
 """Write load through ProxySQL and remember exactly which inserts were acknowledged.
 After a failover we can then ask: which acknowledged writes are missing (lost)?"""
 import argparse, json, threading, time, pymysql
+from common import serve_metrics
+
+LIVE = {"ok": 0, "err": 0, "last_ok": 0.0, "lock": threading.Lock()}
 
 
 def worker(wid, stop, out, delay):
@@ -14,10 +17,15 @@ def worker(wid, stop, out, delay):
             with c.cursor() as cur:
                 cur.execute("INSERT INTO lab.orders(id, writer, payload) VALUES (%s,%s,%s)",
                             (rid, wid, "x" * 100))
-            acked.append((rid, time.time()))
+            t = time.time()
+            acked.append((rid, t))
+            with LIVE["lock"]:
+                LIVE["ok"] += 1; LIVE["last_ok"] = t
             seq += 1
         except Exception as e:
             errors.append((time.time(), str(e)[:80]))
+            with LIVE["lock"]:
+                LIVE["err"] += 1
             seq += 1  # the id may or may not have been written; never reuse it
             try:
                 c and c.close()
@@ -36,7 +44,12 @@ def main():
     ap.add_argument("--seconds", type=float, default=20)
     ap.add_argument("--delay", type=float, default=0.0)
     ap.add_argument("--out", default="writer.json")
+    ap.add_argument("--metrics-port", type=int, default=0, help="expose app-side metrics (e.g. 9201)")
     a = ap.parse_args()
+    if a.metrics_port:
+        serve_metrics(a.metrics_port, lambda: (
+            f"lab_app_writes_ok_total {LIVE['ok']}\nlab_app_write_errors_total {LIVE['err']}\n"
+            f"lab_app_last_ok_write_timestamp_seconds {LIVE['last_ok']:.3f}\n"))
     stop, out = threading.Event(), {}
     ts = [threading.Thread(target=worker, args=(i + 1, stop, out, a.delay)) for i in range(a.threads)]
     [t.start() for t in ts]

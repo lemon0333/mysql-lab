@@ -47,6 +47,13 @@ def main():
     q(src, """CREATE TABLE IF NOT EXISTS lab.orders (
                 id BIGINT PRIMARY KEY, writer INT NOT NULL, payload VARCHAR(200) NOT NULL,
                 created_at TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3))""")
+    # tools/ha_exporter.py writes NOW(6) here every 0.5 s to measure end-to-end lag.
+    # Same name and ts column as pt-heartbeat, so ProxySQL can read it too
+    # (mysql-monitor_replication_lag_use_percona_heartbeat). One row: whoever is source updates it.
+    q(src, "CREATE DATABASE IF NOT EXISTS percona")
+    q(src, "CREATE TABLE IF NOT EXISTS percona.heartbeat (id INT PRIMARY KEY, ts DATETIME(6) NOT NULL)")
+    q(src, "GRANT SELECT ON percona.heartbeat TO 'monitor'@'%'")
+    q(src, "GRANT SELECT ON percona.heartbeat TO 'app'@'%'")
     import time; time.sleep(1)
     for n, c in cs.items():
         if n == a.source:

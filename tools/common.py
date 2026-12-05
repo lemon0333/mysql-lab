@@ -39,3 +39,23 @@ def now():
 
 def log(*a):
     print(now(), *a, flush=True)
+
+
+def serve_metrics(port, render):
+    """Expose render() as Prometheus text on :port (used by writer.py and failover.py)."""
+    import http.server, threading
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            body = render().encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain; version=0.0.4")
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *a):
+            pass
+    srv = http.server.ThreadingHTTPServer(("", port), H)
+    srv.allow_reuse_address = True
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv

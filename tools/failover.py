@@ -11,7 +11,25 @@ ProxySQL needs no call: it sees read_only=0 on the new node and moves it to the 
 A crashed old source boots read-only (persisted), so it cannot take writes when it returns.
 """
 import argparse, json, time
-from common import conn, q, one, log, NODES
+from common import conn, q, one, log, NODES, serve_metrics
+
+# what the controller is doing, for Prometheus/Grafana (--metrics-port)
+LIVE = {"source": None, "phases": {}, "failovers": 0}
+PHASES = ["first_miss", "suspected", "confirmed", "assessed", "elected", "candidate_applied",
+          "caught_up", "promoted", "repointed"]
+
+
+def render_metrics():
+    out = [f'lab_controller_source{{node="{LIVE["source"]}"}} 1', f"lab_failovers_total {LIVE['failovers']}"]
+    out += [f'lab_failover_phase_timestamp_seconds{{phase="{p}"}} {t:.3f}' for p, t in LIVE["phases"].items()]
+    return "\n".join(out) + "\n"
+
+
+class Events(list):
+    """events.append(("phase", t)) also updates the live metrics."""
+    def append(self, x):
+        super().append(x)
+        LIVE["phases"][x[0]] = x[1]
 
 
 def alive(node, timeout):
@@ -212,10 +230,14 @@ def main():
     ap.add_argument("--errant-check", action="store_true")
     ap.add_argument("--no-catch-up", action="store_true")
     ap.add_argument("--max-wait", type=float, default=120)
+    ap.add_argument("--metrics-port", type=int, default=0, help="expose controller metrics (e.g. 9202)")
     a = ap.parse_args()
+    if a.metrics_port:
+        serve_metrics(a.metrics_port, render_metrics)
     src = current_source()
+    LIVE["source"] = src
     log("watching source", src)
-    misses, events = 0, []
+    misses, events = 0, Events()
     while True:
         if alive(src, a.interval):
             misses = 0
@@ -245,11 +267,13 @@ def main():
         new = failover(src, events, policy=a.policy, never=[x for x in a.never.split(",") if x],
                        prefer=[x for x in a.prefer.split(",") if x], errant_check=a.errant_check,
                        catch_up=not a.no_catch_up, max_wait_s=a.max_wait, report=report)
+        LIVE["failovers"] += 1
         if a.events:
             json.dump({"old": src, "new": new, "events": events, "report": report}, open(a.events, "w"))
         if a.once:
             return
-        src, misses, events = new, 0, []
+        src, misses, events = new, 0, Events()
+        LIVE["source"] = src
 
 
 if __name__ == "__main__":
