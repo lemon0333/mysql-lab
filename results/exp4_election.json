@@ -1,0 +1,146 @@
+[
+ {
+  "scenario": "4a_lossless",
+  "args": "--policy lossless",
+  "elected": "mysql2",
+  "candidates": {
+   "mysql2": {
+    "backlog": 19028,
+    "missing": 0,
+    "errant": 0
+   },
+   "mysql3": {
+    "backlog": 0,
+    "missing": 10335,
+    "errant": 0
+   }
+  },
+  "rebuild": [],
+  "acked_before_crash": 18805,
+  "lost_acked": 0,
+  "errant_row_on_new_source": false,
+  "write_gap_s": 0.03,
+  "promote_after_crash_s": 29.67
+ },
+ {
+  "scenario": "4a_fastest",
+  "args": "--policy fastest",
+  "elected": "mysql3",
+  "candidates": {
+   "mysql2": {
+    "backlog": 21232,
+    "missing": 0,
+    "errant": 0
+   },
+   "mysql3": {
+    "backlog": 0,
+    "missing": 12394,
+    "errant": 0
+   }
+  },
+  "rebuild": [
+   "mysql2"
+  ],
+  "acked_before_crash": 20965,
+  "lost_acked": 12127,
+  "errant_row_on_new_source": false,
+  "write_gap_s": 5.63,
+  "promote_after_crash_s": 4.54
+ },
+ {
+  "scenario": "4b_catchup",
+  "args": "--never mysql3",
+  "elected": "mysql2",
+  "candidates": {
+   "mysql2": {
+    "backlog": 0,
+    "missing": 6580,
+    "errant": 0
+   },
+   "mysql3": {
+    "backlog": 0,
+    "missing": 0,
+    "errant": 0
+   }
+  },
+  "rebuild": [],
+  "acked_before_crash": 15061,
+  "lost_acked": 0,
+  "errant_row_on_new_source": false,
+  "write_gap_s": 8.64,
+  "promote_after_crash_s": 7.37
+ },
+ {
+  "scenario": "4b_no_catchup",
+  "args": "--never mysql3 --no-catch-up",
+  "elected": "mysql2",
+  "candidates": {
+   "mysql2": {
+    "backlog": 0,
+    "missing": 5966,
+    "errant": 0
+   },
+   "mysql3": {
+    "backlog": 0,
+    "missing": 0,
+    "errant": 0
+   }
+  },
+  "rebuild": [
+   "mysql3"
+  ],
+  "acked_before_crash": 14609,
+  "lost_acked": 5832,
+  "errant_row_on_new_source": false,
+  "write_gap_s": 4.62,
+  "promote_after_crash_s": 4.55
+ },
+ {
+  "scenario": "4c_naive",
+  "args": "",
+  "elected": "mysql3",
+  "candidates": {
+   "mysql2": {
+    "backlog": 0,
+    "missing": 5506,
+    "errant": 0
+   },
+   "mysql3": {
+    "backlog": 0,
+    "missing": 0,
+    "errant": 0
+   }
+  },
+  "rebuild": [],
+  "acked_before_crash": 14223,
+  "lost_acked": 0,
+  "errant_row_on_new_source": true,
+  "write_gap_s": 4.54,
+  "promote_after_crash_s": 4.47
+ },
+ {
+  "scenario": "4c_errant_check",
+  "args": "--errant-check",
+  "elected": "mysql2",
+  "candidates": {
+   "mysql2": {
+    "backlog": 0,
+    "missing": 4238,
+    "errant": 0
+   },
+   "mysql3": {
+    "backlog": 0,
+    "missing": 0,
+    "errant": 1
+   }
+  },
+  "rebuild": [
+   "mysql3"
+  ],
+  "acked_before_crash": 12913,
+  "lost_acked": 0,
+  "errant_row_on_new_source": false,
+  "write_gap_s": 6.02,
+  "promote_after_crash_s": 6.21
+ }
+]
