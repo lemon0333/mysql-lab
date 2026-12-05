@@ -1,0 +1,12 @@
+10:43:03.889 writes start (60/s)
+10:43:13.894 backup start (xtrabackup on replica mysql2)
+10:43:18.360 backup done in 4459 ms, size 79M
+10:43:18.367 backup GTID: mysql-bin.000002 198 73d93e06-efcf-11f1-9463-0a9b0615a7fe:1-724 
+10:43:33.394 ACCIDENT: DROP TABLE lab.orders on the source
+10:43:44.555 DROP transaction GTID: 73d93e06-efcf-11f1-9463-0a9b0615a7fe:1795
+10:43:44.557 restore start
+10:43:47.947   prepare (apply redo log) done at +3386 ms
+10:43:51.412   backup restored and server up at +6729 ms (rows: 722)
+10:43:56.219   binlog replay done at +11657 ms
+10:43:56.228 restore total: 11667 ms
+acknowledged before DROP: 1780, restored rows: 1792, missing: 0

@@ -1,0 +1,27 @@
+groups:
+  - name: mysql-ha
+    rules:
+      - alert: MySQLDown
+        expr: mysql_up == 0
+        for: 4s
+        labels: {severity: critical}
+        annotations: {summary: "{{ $labels.instance }} is not responding"}
+      - alert: NoWritableSource
+        # nobody is accepting writes: failover has not happened yet (or failed)
+        expr: count(mysql_global_variables_read_only == 0 and on(instance) mysql_up == 1) == 0 or absent(mysql_global_variables_read_only == 0)
+        for: 4s
+        labels: {severity: critical}
+      - alert: SplitBrain
+        # two writable nodes at once = risk of diverging data
+        expr: count(mysql_global_variables_read_only == 0 and on(instance) mysql_up == 1) > 1
+        for: 2s
+        labels: {severity: critical}
+      - alert: ReplicationStopped
+        expr: mysql_slave_status_replica_sql_running == 0 or mysql_slave_status_replica_io_running == 0
+        for: 6s
+        labels: {severity: warning}
+      - alert: ReplicationLagHigh
+        expr: mysql_slave_status_seconds_behind_source > 5
+        for: 6s
+        labels: {severity: warning}
+        annotations: {summary: "{{ $labels.instance }} is {{ $value }}s behind"}

@@ -1,0 +1,1081 @@
+[
+ {
+  "t": 0.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 11,
+   "mysql3": 9,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 1.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 1
+  },
+  "reads_of_20": {
+   "mysql2": 9,
+   "mysql3": 11,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 2.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 12,
+   "mysql3": 8,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 3.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 13,
+   "mysql3": 7,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 4.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 10,
+   "mysql3": 10,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 5.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 8,
+   "mysql3": 12,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 6.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 11,
+   "mysql3": 9,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 7.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 11,
+   "mysql3": 9,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 8.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 1
+  },
+  "reads_of_20": {
+   "mysql2": 13,
+   "mysql3": 7,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 9.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 2
+  },
+  "reads_of_20": {
+   "mysql2": 8,
+   "mysql3": 12,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 10.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 3
+  },
+  "reads_of_20": {
+   "mysql2": 13,
+   "mysql3": 7,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 11.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 4
+  },
+  "reads_of_20": {
+   "mysql2": 11,
+   "mysql3": 9,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 12.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 5
+  },
+  "reads_of_20": {
+   "mysql2": 12,
+   "mysql3": 8,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 13.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 6
+  },
+  "reads_of_20": {
+   "mysql2": 16,
+   "mysql3": 4,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": []
+ },
+ {
+  "t": 14.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 7
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": []
+ },
+ {
+  "t": 15.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 8
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "pending"
+   ]
+  ]
+ },
+ {
+  "t": 16.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 9
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "pending"
+   ]
+  ]
+ },
+ {
+  "t": 17.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 10
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "pending"
+   ]
+  ]
+ },
+ {
+  "t": 18.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 11
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "pending"
+   ]
+  ]
+ },
+ {
+  "t": 19.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 12
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "pending"
+   ]
+  ]
+ },
+ {
+  "t": 20.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 13
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "pending"
+   ]
+  ]
+ },
+ {
+  "t": 21.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 14
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 22.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 15
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 23.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 16
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 24.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 17
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 25.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 18
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 26.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 19
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 27.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 20
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 28.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 21
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 29.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 22
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 30.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 23
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 31.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 24
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 32.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 25
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 33.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 25
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 34.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 16
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 35.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 8
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "SHUNNED"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 36.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 1
+  },
+  "reads_of_20": {
+   "mysql2": 20,
+   "mysql3": 0,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 37.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 15,
+   "mysql3": 5,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 38.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 1
+  },
+  "reads_of_20": {
+   "mysql2": 11,
+   "mysql3": 9,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": [
+   [
+    "ReplicationLagHigh",
+    "mysql3",
+    "firing"
+   ]
+  ]
+ },
+ {
+  "t": 39.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 8,
+   "mysql3": 12,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 40.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 7,
+   "mysql3": 13,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 41.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 7,
+   "mysql3": 13,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 42.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 8,
+   "mysql3": 12,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 43.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 12,
+   "mysql3": 8,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 44.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 6,
+   "mysql3": 14,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 45.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 12,
+   "mysql3": 8,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 46.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 9,
+   "mysql3": 11,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 47.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 10,
+   "mysql3": 10,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 48.0,
+  "lag": {
+   "mysql2": 1,
+   "mysql3": 1
+  },
+  "reads_of_20": {
+   "mysql2": 9,
+   "mysql3": 11,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 49.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 8,
+   "mysql3": 12,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 50.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 12,
+   "mysql3": 8,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 51.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 7,
+   "mysql3": 13,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 52.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 11,
+   "mysql3": 9,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 53.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 9,
+   "mysql3": 11,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ },
+ {
+  "t": 54.0,
+  "lag": {
+   "mysql2": 0,
+   "mysql3": 0
+  },
+  "reads_of_20": {
+   "mysql2": 6,
+   "mysql3": 14,
+   "mysql1": 0
+  },
+  "proxysql": {
+   "mysql2": "ONLINE",
+   "mysql3": "ONLINE"
+  },
+  "alerts": []
+ }
+]
