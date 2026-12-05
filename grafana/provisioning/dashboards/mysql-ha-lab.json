@@ -336,17 +336,19 @@
     {
      "refId": "A",
      "expr": "lab_rpo_exposure_trx",
-     "legendFormat": "{{source}}"
+     "legendFormat": "{{source}}",
+     "instant": true,
+     "range": false
     }
    ],
    "options": {
     "reduceOptions": {
      "calcs": [
-      "lastNotNull"
+      "last"
      ]
     },
     "colorMode": "background",
-    "graphMode": "area"
+    "graphMode": "none"
    },
    "description": "Source transactions that no replica has received. This is what a failover would lose right now.",
    "fieldConfig": {
