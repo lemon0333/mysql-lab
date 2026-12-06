@@ -252,15 +252,21 @@ def main():
         log(f"source {src} missed {misses} checks -> asking replicas")
         events.append(("suspected", time.time()))
         deadline = time.time() + a.confirm_timeout
+        confirmed = False
         while time.time() < deadline:
             views = [replica_view(n, src) for n in NODES if n != src]
             if views and all(v is False for v in views if v is not None) and any(v is False for v in views):
+                confirmed = True
                 break
             if alive(src, a.interval):
                 break
             time.sleep(0.2)
         if alive(src, a.interval):
             log("source is back, no failover"); misses = 0; continue
+        if not confirmed:
+            # only the controller lost the source: the replicas still see it (or cannot be asked).
+            # Promoting now would give two writable sources, so do nothing.
+            log("replicas do not confirm the source is down -> no failover"); misses = 0; continue
         events.append(("confirmed", time.time()))
         log("replicas confirm the source is down")
         report = {}
